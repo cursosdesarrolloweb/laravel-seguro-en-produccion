@@ -12,7 +12,7 @@
         "league/commonmark": "2.6.1",
         "league/flysystem": "3.29.1",
         "livewire/livewire": "3.6.1",
-        "nesbot/carbon": "3.8.6",
+        "nesbot/carbon": "3.15.2",
         "symfony/console": "7.2.*",
         "symfony/http-foundation": "7.2.3"
     },
