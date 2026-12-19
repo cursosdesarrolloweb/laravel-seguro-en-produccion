@@ -10,7 +10,7 @@
         "laravel/framework": "12.1.0",
         "laravel/tinker": "^2.10.1",
         "league/commonmark": "2.10.15",
-        "league/flysystem": "3.35.3",
+        "league/flysystem": "3.36.0",
         "livewire/livewire": "3.6.1",
         "nesbot/carbon": "3.15.2",
         "symfony/console": "7.2.*",
