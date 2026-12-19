@@ -9,7 +9,7 @@
         "php": "^8.2",
         "laravel/framework": "12.1.0",
         "laravel/tinker": "^2.10.1",
-        "league/commonmark": "2.6.1",
+        "league/commonmark": "2.10.12",
         "league/flysystem": "3.29.1",
         "livewire/livewire": "3.6.1",
         "nesbot/carbon": "3.8.6",
